@@ -1,16 +1,18 @@
-# React + Vite
+# Frontend de Livros (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Objetivo
+Interface em React que consulta a API Flask de livros. Ao clicar no botão "Buscar Livros", a aplicação faz uma requisição GET para a rota /livros e exibe os três livros retornados (ID, título, autor e ano), com mensagens de carregamento e de erro.
 
-Currently, two official plugins are available:
+## Pré-requisito
+API Flask em execução na porta 5000 (repositório: api-livros-flask).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Instalação
+npm install
 
-## React Compiler
+## Execução
+npm run dev
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Depois abra http://localhost:5173/ no navegador.
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Observação
+O arquivo vite.config.js possui um proxy: as chamadas feitas para /api/livros são encaminhadas para http://127.0.0.1:5000/livros.
